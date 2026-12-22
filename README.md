@@ -2,6 +2,8 @@
 
 AI analyses of football matches, with the reasoning behind every pick and a public record of how past picks turned out.
 
+Built on the [AI Sports Predictions API](https://www.aisportspredictionsapi.com/), which collects the match data and runs the AI analysis.
+
 [Website](https://www.predictiifootball.com/) ·
 [Statistics](https://www.predictiifootball.com/statistics) ·
 [How it works](https://www.predictiifootball.com/about) ·
@@ -9,7 +11,7 @@ AI analyses of football matches, with the reasoning behind every pick and a publ
 
 ![Home page of AI Football Predictions](screenshots/home.jpg)
 
-The site is in beta and everything on it is free for now. This repository only presents the project. The source code is private.
+This repository only presents the project. The source code is private.
 
 ## What you get
 
@@ -50,7 +52,7 @@ You can test your own picks, or the AI's, with virtual coins. New accounts get 1
 
 The site runs on the [AI Sports Predictions API](https://www.aisportspredictionsapi.com/), made by the same team. It offers the same data and analyses over REST and MCP. Documentation and examples are in [aisportspredictions-api-docs](https://github.com/gabrielpetrutbadicioiu/aisportspredictions-api-docs).
 
-The website is built with React and TypeScript. It shares its logic with the mobile apps through Kotlin Multiplatform.
+The website is built with React and TypeScript. It shares its logic with the mobile apps through Kotlin Multiplatform. The backend is built with Java and Spring Boot, and is presented in [ai-football-predictions-backend](https://github.com/gabrielpetrutbadicioiu/ai-football-predictions-backend).
 
 ## Limitations
 
